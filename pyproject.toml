@@ -3,7 +3,7 @@ name = "inveniordm-reference-repo-instance"
 description = "Add your description here"
 readme = "README.md"
 version = "15.0.0b2.dev0"
-requires-python = "~= 3.14.0"
+requires-python = ">=3.14.0,<3.16"
 
 dependencies = [
   "invenio-app-rdm[opensearch2,s3]~=15.0.0b2.dev0",
