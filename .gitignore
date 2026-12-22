@@ -73,3 +73,7 @@ data/.minio.sys
 
 # Celery
 celerybeat-schedule
+celerybeat-schedule-*
+
+# removed translations
+e2e/translations/
