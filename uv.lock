@@ -2634,11 +2634,11 @@ wheels = [
 
 [[package]]
 name = "isbnlib2"
-version = "3.11.26"
+version = "3.11.27"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/b2/df/0dc579906e0f027cf2b750fc11a24b2c026b4e9c76f7afbc51c9c39b7427/isbnlib2-3.11.26.tar.gz", hash = "sha256:305e3b75a5ca249367c7d2b11d66776872719ff98e2baef4be4137bf84b6aed2", size = 58871, upload-time = "2026-11-13T17:33:27.927Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ef/e3/be92cbb7ea1f1f530d887a0a9c49e30ed419f38a51aab80b221a482a644e/isbnlib2-3.11.27.tar.gz", hash = "sha256:a7faf149123bcd2cf2ed00ee5e866e28aa32eba0ebb3b83441fa2d53d452f1b5", size = 58902, upload-time = "2026-12-22T14:55:28.672Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3b/7c/d7ac9f39b472a0ea9a6d1f6ee2849fe1ba67e78e308f2b685810600b91ef/isbnlib2-3.11.26-py3-none-any.whl", hash = "sha256:539aa384745ad73bcbc6a40a0f58835d5567f4408c20a219d097d2449d9c234d", size = 68404, upload-time = "2026-11-13T17:33:26.614Z" },
+    { url = "https://files.pythonhosted.org/packages/fb/fe/4ae80fc17ba8c113a2d77758d141a7d81b6c5d6ceb7f512ac93b08094fd8/isbnlib2-3.11.27-py3-none-any.whl", hash = "sha256:fecd145e2d44a10129aaee6cac4a3271300c5c0fff305cf2d7537d6eb95533a4", size = 68452, upload-time = "2026-12-22T14:55:27.47Z" },
 ]
 
 [[package]]
@@ -3519,7 +3519,7 @@ wheels = [
 
 [[package]]
 name = "pipenv"
-version = "2026.14.2"
+version = "2026.14.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "certifi" },
@@ -3528,9 +3528,9 @@ dependencies = [
     { name = "setuptools" },
     { name = "virtualenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9a/ef/d8cbb1edc7eab4ddc6551a96ca560e888c8d4d71ba57bfbe1a2cf6df03a0/pipenv-2026.14.2.tar.gz", hash = "sha256:48967b558a57273751676aefccd60c2f4b2ffc1fc29986fe3485165583126659", size = 5213993, upload-time = "2026-12-18T23:25:12.481Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5b/84/aa65977936b845baee5b9c9f61ed6db0242293810419b3f0ac553103ae3e/pipenv-2026.14.4.tar.gz", hash = "sha256:6a720c8c9bae1424bb33e4108d5b64744ba4e4ede5e47ec6b714a5c6e35cc0fb", size = 5232690, upload-time = "2026-12-22T06:50:49.28Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d7/6e/8971fec8d7c6e4b3f029e1c45661d52638c33fc0449b16598d7ba835b57c/pipenv-2026.14.2-py3-none-any.whl", hash = "sha256:eaf1d874531a02998a6724b932fa26d2cf8bce3950e5bebf599a63d435e89b96", size = 2838690, upload-time = "2026-12-18T23:25:10.138Z" },
+    { url = "https://files.pythonhosted.org/packages/3b/80/dd3aa631aa6f1007165d89f9e4787eb295a9f1eb714e96ea65fdaf941e08/pipenv-2026.14.4-py3-none-any.whl", hash = "sha256:fa5e07303054671deaaf1c903d29a9c36aced8e516e9df56313d78e6e1d76806", size = 2844452, upload-time = "2026-12-22T06:50:47.577Z" },
 ]
 
 [[package]]
@@ -3786,11 +3786,11 @@ wheels = [
 
 [[package]]
 name = "pygments"
-version = "2.21.0"
+version = "2.21.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/49/2e/ced460408999b33da6b31b0021b0f37d329e202d4169aeb164493778f25b/pygments-2.21.0.tar.gz", hash = "sha256:610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c", size = 5005329, upload-time = "2026-08-17T08:02:48.824Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/79/ed/5d12f19e8ad5e6a2ba0e1e10cdb1de6ee77a266065dc893645412aeb82bc/pygments-2.21.1.tar.gz", hash = "sha256:53c6f74de0141a082ac434e208b3f467b4698804b75b40e5e1570f331b04243d", size = 5025033, upload-time = "2026-12-22T15:22:01.358Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl", hash = "sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9", size = 1250147, upload-time = "2026-08-17T08:02:44.912Z" },
+    { url = "https://files.pythonhosted.org/packages/1e/69/7571ad1e4f4bc84a53d917d18e4cf0b75c2c71b2ee5baeb44637a91c47f6/pygments-2.21.1-py3-none-any.whl", hash = "sha256:25abec17e464ad42ce80606a0f2f9d9097c59868e168ec41f28620c1d74f15e6", size = 1256096, upload-time = "2026-12-22T15:21:59.604Z" },
 ]
 
 [[package]]
